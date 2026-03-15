@@ -8,6 +8,7 @@ function Get-MssageInfo {
         if ($IsWindows) {
             Import-Module $PSScriptRoot\functions\Get-WindowsInfo.psm1 -Force
             Import-Module $PSScriptRoot\logos\Get-WindowsLogo.psm1 -Force
+            Get-WindowsLogo
         }
 
         if ($IsLinux) {
