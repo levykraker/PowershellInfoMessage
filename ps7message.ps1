@@ -12,7 +12,7 @@ function Get-MssageInfo {
         }
 
         if ($IsLinux) {
-            Import-Module $PSScriptRoot\function\Get-LinuxFamily.psm1 -Force
+            Import-Module $PSScriptRoot\functions\Get-LinuxFamily.psm1 -Force
             Import-Module $PSScriptRoot\functions\Get-LinuxInfo.psm1 -Force
             $OSFamily = Get-LinuxFamily
             switch ($OSFamily) {
